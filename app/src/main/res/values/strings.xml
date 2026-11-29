@@ -1,0 +1,42 @@
+<resources>
+    <string name="app_name">ProjetoPDM</string>
+    <string name="configuracoes_titulo">CONFIGURAÇÕES</string>
+    <string name="configuracoes_subtitulo">Prepare e personalize as suas preferências de ajuda.</string>
+    <string name="configuracoes_ajuda_titulo">INFORMAÇÕES DE AJUDA</string>
+    <string name="contactos_confianca">Contactos de confiança</string>
+    <string name="mensagem_ajuda">Mensagem de ajuda</string>
+    <string name="local_referencia">Local de referência</string>
+    <string name="ajuda_discreta">Ajuda discreta</string>
+    <string name="contactos_descricao">Pessoas que podem receber um alerta</string>
+    <string name="mensagem_descricao">Texto utilizado no pedido de ajuda</string>
+    <string name="local_descricao">Localização alternativa</string>
+    <string name="configuracoes_funcionamento_titulo">FUNCIONAMENTO</string>
+    <string name="ajuda_descricao">Informações e simulação</string>
+    <string name="contactos_guardados">CONTACTOS GUARDADOS</string>
+    <string name="adicionar_contacto">Adicionar contacto</string>
+    <string name="editar_contacto">Editar contacto</string>
+    <string name="eliminar_contacto">Eliminar contacto</string>
+    <string name="nome_contacto">Nome</string>
+    <string name="nome_contacto_hint">Introduz o nome</string>
+    <string name="telefone_contacto">Telefone</string>
+    <string name="telefone_contacto_hint">Introduz o número de telefone</string>
+    <string name="guardar_contacto">Guardar contacto</string>
+    <string name="guardar_alteracoes">Guardar alterações</string>
+    <string name="mensagem_ajuda_descricao">Personaliza a mensagem que será utilizada no pedido de ajuda.</string>
+    <string name="mensagem_ajuda_hint">Escreve a tua mensagem de ajuda</string>
+    <string name="guardar_mensagem">Guardar mensagem</string>
+    <string name="mensagem_padrao">Preciso de ajuda, chama alguém.</string>
+    <string name="mensagem_guardada">Mensagem guardada com sucesso</string>
+    <string name="mensagem_vazia">Introduz uma mensagem de ajuda</string>
+    <string name="localizacao_titulo">Localização de ajuda</string>
+    <string name="localizacao_descricao">Configura como a localização poderá ser incluída no pedido de ajuda.</string>
+
+    <string name="localizacao_atual">Localização atual</string>
+    <string name="localizacao_atual_descricao">Ao ativar o SOS, a aplicação tentará obter automaticamente a localização atual do dispositivo, caso tenha permissão.</string>
+
+    <string name="local_referencia_descricao">Define uma morada alternativa para utilizar quando não for possível obter a localização atual.</string>
+    <string name="local_referencia_hint">Rua, número, código postal e localidade</string>
+    <string name="guardar_local">Guardar morada</string>
+
+
+</resources>

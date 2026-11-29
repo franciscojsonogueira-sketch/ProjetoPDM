@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="fundo">#F7F7F5</color>
+    <color name="texto_principal">#292E31</color>
+    <color name="texto_secundario">#626D73</color>
+    <color name="superficie">#FFFFFF</color>
+    <color name="separador">#E5E7E7</color>
+</resources>
