@@ -51,10 +51,5 @@ class SettingsActivity : AppCompatActivity() {
         btnAjuda.setOnClickListener {
             startActivity(Intent(this, AjudaDiscretaActivity::class.java))
         }
-
-
-        //-----------------------------------------------------------------------------------------
-
-
     }
 }
