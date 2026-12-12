@@ -13,12 +13,18 @@ import androidx.lifecycle.lifecycleScope
 import com.example.projetopdm.database.AppDatabase
 import com.example.projetopdm.database.Contacto
 import kotlinx.coroutines.launch
+import com.example.projetopdm.quiz.ativarBotaoVoltar
+import com.example.projetopdm.quiz.ativarSairRapido
 
 class AdicionarContactoActivity : AppCompatActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_adicionar_contacto)
+
+        // Seta "Voltar" e botão "Sair rápido" (funções do módulo quiz)
+        ativarBotaoVoltar(this)
+        ativarSairRapido(this)
 
 //--------------------------------------------------------------------------------------
 
@@ -35,8 +41,9 @@ class AdicionarContactoActivity : AppCompatActivity() {
                 return@setOnClickListener
             }
 
-            if (!telefone.matches(Regex("^[0-9]{9}$"))) {
-                editTelefone.error = "Introduz um número de telefone com 9 dígitos"
+            // Só números de telemóvel portugueses (91, 92, 93 ou 96): um número fixo não recebe SMS
+            if (!telefone.matches(Regex("^9[1236][0-9]{7}$"))) {
+                editTelefone.error = "Introduz um número de telemóvel (9 dígitos, começado por 9)"
                 return@setOnClickListener
             }
 
@@ -45,13 +52,27 @@ class AdicionarContactoActivity : AppCompatActivity() {
 
             lifecycleScope.launch {
                 try {
+                    val db = AppDatabase.getDatabase(this@AdicionarContactoActivity)
+
+                    // Não deixar guardar o mesmo número duas vezes (o SOS enviaria 2 SMS à mesma pessoa)
+                    var repetido = false
+                    for (c in db.contactoDao().obterTodos()) {
+                        if (c.telefone == telefone) {
+                            repetido = true
+                        }
+                    }
+                    if (repetido) {
+                        editTelefone.error = "Este número já está nos teus contactos"
+                        btnGuardar.isEnabled = true
+                        return@launch
+                    }
+
                     //cria o objeto contacto coms os dados introduzidos
                     val contacto = Contacto(
                         nome = nome,
                         telefone = telefone
                     )
 
-                    val db = AppDatabase.getDatabase(this@AdicionarContactoActivity)
                     db.contactoDao().inserir(contacto)
 
                     Toast.makeText(

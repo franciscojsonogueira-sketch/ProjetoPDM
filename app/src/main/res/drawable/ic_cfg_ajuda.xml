@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone das Definições (desenho simples, mesmo estilo dos ícones do ecrã inicial). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M2,12 C5,6 19,6 22,12 C19,18 5,18 2,12 Z"
+        android:strokeColor="@color/quiz_coral"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M12,15 A3,3 0 1 1 12,9 A3,3 0 1 1 12,15 Z"
+        android:strokeColor="@color/quiz_coral"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

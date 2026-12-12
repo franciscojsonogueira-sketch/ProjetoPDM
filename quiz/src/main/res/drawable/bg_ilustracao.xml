@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Faixa por trás da ilustração do quiz: a mesma cor do fundo do desenho, para não se notar onde acaba. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#EAF4F1" />
+    <corners android:radius="20dp" />
+</shape>

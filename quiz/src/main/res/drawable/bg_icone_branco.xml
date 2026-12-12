@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fundo branco de um ícone dentro de um cartão colorido. -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="@color/quiz_superficie" />
+    <corners android:radius="14dp" />
+</shape>

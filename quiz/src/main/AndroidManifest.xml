@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Activities do módulo "quiz". O Android junta este manifest com o da app automaticamente.
+     Todos os ecrãs ficam na vertical (portrait), por isso não é preciso guardar o estado ao rodar. -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <application>
+        <!-- Ecrã inicial: é o único ícone da app ("ProjetoPDM").
+             O SOS abre a partir daqui ("Mensagem rápida") ou pelo atalho que aparece
+             ao manter o dedo no ícone (ficheiro res/xml/atalhos_quiz.xml). -->
+        <activity
+            android:name=".InicioActivity"
+            android:exported="true"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <meta-data
+                android:name="android.app.shortcuts"
+                android:resource="@xml/atalhos_quiz" />
+        </activity>
+
+        <!-- "Como funciona" (abre pelo "?" do ecrã inicial) -->
+        <activity
+            android:name=".ComoFuncionaActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+
+        <!-- "Onde pedir ajuda" e "Plano de segurança" -->
+        <activity
+            android:name=".AjudaActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+        <activity
+            android:name=".PlanoSegurancaActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+
+        <!-- Autoavaliação -->
+        <activity
+            android:name=".QuizInicioActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+        <activity
+            android:name=".QuizActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+        <activity
+            android:name=".ResultadoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+
+        <!-- Aprender: tipos de violência e jogos -->
+        <activity
+            android:name=".jogos.AprenderActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+        <activity
+            android:name=".jogos.TiposViolenciaActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+        <activity
+            android:name=".jogos.JogoActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+    </application>
+
+</manifest>

@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ícone desenhado para o projeto (a cor muda-se com android:tint no ecrã). -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+    <path
+        android:pathData="M8,8 A4,4 0 1 0 16,8 A4,4 0 1 0 8,8 Z"
+        android:strokeColor="@color/quiz_texto"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M4,21 C4,16.5 8,14.5 12,14.5 C16,14.5 20,16.5 20,21"
+        android:strokeColor="@color/quiz_texto"
+        android:strokeWidth="2"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

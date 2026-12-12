@@ -24,4 +24,5 @@ dependencyResolutionManagement {
 
 rootProject.name = "ProjetoPDM"
 include(":app")
+include(":quiz")
  

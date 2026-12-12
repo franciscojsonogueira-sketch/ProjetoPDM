@@ -16,8 +16,23 @@ import android.widget.Button
 import androidx.appcompat.app.AlertDialog
 import android.widget.Toast
 import com.example.projetopdm.database.Contacto
+import com.example.projetopdm.quiz.ativarBotaoVoltar
+import com.example.projetopdm.quiz.ativarSairRapido
+import android.Manifest
+import android.content.pm.PackageManager
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.content.ContextCompat
 
 class ContactosActivity : AppCompatActivity() {
+
+    // Pedido de autorização para enviar SMS: o SOS precisa dela para avisar os contactos.
+    // É pedida aqui (e não só no SOS) para ficar tratada antes de uma emergência.
+    private var jaPediuSms = false
+    private val pedidoSms = registerForActivityResult(ActivityResultContracts.RequestPermission()) { autorizado ->
+        if (!autorizado) {
+            Toast.makeText(this, "Sem esta autorização, o SOS não consegue enviar SMS.", Toast.LENGTH_LONG).show()
+        }
+    }
 
 
     private val adapter = ContactoAdapter(
@@ -44,6 +59,10 @@ class ContactosActivity : AppCompatActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         setContentView(R.layout.activity_contactos)
+
+        // Seta "Voltar" e botão "Sair rápido" (funções do módulo quiz)
+        ativarBotaoVoltar(this)
+        ativarSairRapido(this)
 
         //---------------------------------------------------------------------------------
 
@@ -77,9 +96,24 @@ class ContactosActivity : AppCompatActivity() {
             val contactos = db.contactoDao().obterTodos()
 
             adapter.atualizarContactos(contactos)
+
+            // Já há contactos: pedir a autorização de SMS, se ainda não foi dada
+            if (contactos.isNotEmpty()) {
+                pedirSmsSeFaltar()
+            }
         }
     }
 
+
+    /** Pede a autorização de SMS (só uma vez cada vez que este ecrã é aberto). */
+    private fun pedirSmsSeFaltar() {
+        val autorizado = ContextCompat.checkSelfPermission(this, Manifest.permission.SEND_SMS) ==
+            PackageManager.PERMISSION_GRANTED
+        if (!autorizado && !jaPediuSms) {
+            jaPediuSms = true
+            pedidoSms.launch(Manifest.permission.SEND_SMS)
+        }
+    }
 
     private fun confirmarEliminacao(contacto: Contacto) {
 

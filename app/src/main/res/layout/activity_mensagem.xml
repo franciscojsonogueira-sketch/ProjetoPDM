@@ -1,53 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Mensagem de ajuda. -->
+<!-- O FrameLayout trata das barras do sistema; o LinearLayout de dentro tem as margens. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/fundo"
-    android:fillViewport="true">
+    android:background="@color/quiz_fundo"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp">
 
-        <TextView
+        <include layout="@layout/barra_voltar" />
+
+        <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/mensagem_ajuda"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="12dp" />
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/mensagem_ajuda_descricao"
-            android:textSize="14sp"
-            android:textColor="@color/texto_secundario"
-            android:layout_marginBottom="24dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="8dp">
+                <TextView
+                    android:accessibilityHeading="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/mensagem_ajuda"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
 
-        <EditText
-            android:id="@+id/editMensagem"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="@string/mensagem_ajuda_hint"
-            android:inputType="textMultiLine|textCapSentences"
-            android:gravity="top|start"
-            android:minLines="4"
-            android:maxLines="6"
-            android:maxLength="300"
-            android:padding="12dp"
-            android:background="@color/superficie"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="24dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="@string/mensagem_ajuda_descricao"
+                    android:textColor="@color/quiz_texto_secundario"
+                    android:textSize="16sp" />
 
-        <Button
-            android:id="@+id/btnGuardarMensagem"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/guardar_mensagem" />
+                <EditText
+                    android:id="@+id/editMensagem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_cartao"
+                    android:hint="@string/mensagem_ajuda_hint"
+                    android:inputType="textMultiLine|textCapSentences"
+                    android:padding="16dp"
+                    android:textSize="17sp"
+                    android:layout_marginTop="24dp"
+                    android:gravity="top|start"
+                    android:maxLength="300"
+                    android:minLines="4" />
 
+                <Button
+                    android:id="@+id/btnGuardarMensagem"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/guardar_mensagem" />
+            </LinearLayout>
+        </ScrollView>
+
+        <include layout="@layout/barra_sair" />
     </LinearLayout>
-</ScrollView>
+
+</FrameLayout>

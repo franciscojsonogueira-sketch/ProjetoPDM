@@ -1,89 +1,121 @@
 <?xml version="1.0" encoding="utf-8"?>
-<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Localização de ajuda. -->
+<!-- O FrameLayout trata das barras do sistema; o LinearLayout de dentro tem as margens. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:fillViewport="true"
-    android:background="@color/fundo">
+    android:background="@color/quiz_fundo"
+    android:fitsSystemWindows="true">
 
     <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
+        android:layout_height="match_parent"
         android:orientation="vertical"
-        android:padding="24dp">
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp">
 
-        <TextView
+        <include layout="@layout/barra_voltar" />
+
+        <ScrollView
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/localizacao_titulo"
-            android:textSize="24sp"
-            android:textStyle="bold"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="12dp" />
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/localizacao_descricao"
-            android:textSize="14sp"
-            android:textColor="@color/texto_secundario"
-            android:layout_marginBottom="28dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="8dp">
+                <TextView
+                    android:accessibilityHeading="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/localizacao_titulo"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
 
-        <!-- Localização atual: informação sobre o funcionamento do SOS -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/localizacao_atual"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="8dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="8dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="@string/localizacao_descricao"
+                    android:textColor="@color/quiz_texto_secundario"
+                    android:textSize="16sp" />
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/localizacao_atual_descricao"
-            android:textSize="14sp"
-            android:textColor="@color/texto_secundario"
-            android:layout_marginBottom="28dp" />
+                <!-- Localização atual: informação sobre o funcionamento do SOS -->
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:background="@drawable/bg_icone_lilas"
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
-        <!-- Morada alternativa quando a localização atual falhar -->
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/local_referencia"
-            android:textSize="18sp"
-            android:textStyle="bold"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="8dp" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="@string/localizacao_atual"
+                        android:textColor="@color/quiz_lilas"
+                        android:textSize="17sp"
+                        android:textStyle="bold" />
 
-        <TextView
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/local_referencia_descricao"
-            android:textSize="14sp"
-            android:textColor="@color/texto_secundario"
-            android:layout_marginBottom="16dp" />
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:lineSpacingExtra="3dp"
+                        android:text="@string/localizacao_atual_descricao"
+                        android:textSize="15sp" />
+                </LinearLayout>
 
-        <EditText
-            android:id="@+id/editLocalReferencia"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:hint="@string/local_referencia_hint"
-            android:inputType="textPostalAddress|textCapWords"
-            android:gravity="top|start"
-            android:minLines="2"
-            android:maxLines="4"
-            android:maxLength="250"
-            android:padding="12dp"
-            android:background="@color/superficie"
-            android:textColor="@color/texto_principal"
-            android:layout_marginBottom="24dp" />
+                <!-- Morada alternativa quando a localização atual falhar -->
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:layout_marginBottom="8dp"
+                    android:letterSpacing="0.05"
+                    android:text="@string/local_referencia"
+                    android:textAllCaps="true"
+                    android:textColor="@color/quiz_texto_secundario"
+                    android:textSize="13sp"
+                    android:textStyle="bold" />
 
-        <Button
-            android:id="@+id/btnGuardarLocal"
-            android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:text="@string/guardar_local" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="10dp"
+                    android:lineSpacingExtra="3dp"
+                    android:text="@string/local_referencia_descricao"
+                    android:textColor="@color/quiz_texto_secundario"
+                    android:textSize="16sp" />
 
+                <EditText
+                    android:id="@+id/editLocalReferencia"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_cartao"
+                    android:hint="@string/local_referencia_hint"
+                    android:inputType="textPostalAddress|textCapWords"
+                    android:padding="16dp"
+                    android:textSize="17sp"
+                    android:gravity="top|start"
+                    android:maxLength="250"
+                    android:minLines="2" />
+
+                <Button
+                    android:id="@+id/btnGuardarLocal"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/guardar_local" />
+            </LinearLayout>
+        </ScrollView>
+
+        <include layout="@layout/barra_sair" />
     </LinearLayout>
-</ScrollView>
+
+</FrameLayout>

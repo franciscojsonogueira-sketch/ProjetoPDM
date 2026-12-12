@@ -1,0 +1,168 @@
+<resources>
+    <!-- Strings do módulo "quiz" (autoavaliação, resultado, jogos e tipos de violência). -->
+
+    <!-- Menu -->
+    <string name="abrir_quiz">Está tudo bem?</string>
+    <string name="jogo_mitos">Mito ou Facto?</string>
+    <string name="jogo_ajudar">Como ajudarias?</string>
+
+    <!-- Geral -->
+    <string name="voltar">Voltar</string>
+    <string name="sair_rapido">Sair rápido</string>
+    <string name="escolhe_resposta">Escolhe uma resposta para continuar.</string>
+    <string name="progresso">%1$d de %2$d</string>
+    <string name="seguinte">Seguinte</string>
+    <string name="voltar_inicio">Voltar ao início</string>
+
+    <!-- Autoavaliação: início -->
+    <string name="quiz_titulo">Está tudo bem?</string>
+    <string name="quiz_descricao">Algumas perguntas sobre a tua relação. No fim, mostramos-te o que pode significar e onde encontrar apoio.</string>
+
+    <!-- Autoavaliação: frases -->
+    <string name="contexto">Pensa no teu parceiro ou parceira, atual ou ex. Diz se cada frase acontece na tua relação.</string>
+    <string name="sim">Sim</string>
+    <string name="nao">Não</string>
+    <string name="nao_sei">Não sei</string>
+    <string name="anterior">Anterior</string>
+    <string name="ver_resultado">Ver resultado</string>
+
+    <!-- Autoavaliação: transição para a parte de risco -->
+    <string name="transicao">Obrigado por responderes. As próximas perguntas ajudam a perceber se estás em segurança. São só mais 10.</string>
+    <string name="continuar">Continuar</string>
+    <string name="ver_resultado_ja">Ver resultado já</string>
+
+    <!-- Autoavaliação: resultado -->
+    <string name="resultado_titulo">Resultado</string>
+    <string name="sos_por_ligar">Não foi possível abrir o SOS.</string>
+    <string name="sem_app">Não foi encontrada nenhuma app para fazer isto.</string>
+
+    <!-- Jogos -->
+    <string name="responder">Responder</string>
+    <string name="ver_pontuacao">Ver pontuação</string>
+    <string name="pontuacao">Acertaste %1$d de %2$d.</string>
+    <string name="fim_jogo_info">Cada partida escolhe perguntas diferentes. Joga outra vez para aprender mais.</string>
+    <string name="jogar_outra_vez">Jogar outra vez</string>
+
+    <!-- Entrada do quiz -->
+    <string name="iniciar_quiz">Começar</string>
+    <string name="desc_quiz">A Ana, tranquila, num espaço só seu, com um cadeado e um coração.</string>
+    <string name="quiz_facto_tempo">Cerca de <b>3 minutos</b></string>
+    <string name="quiz_facto_guardado"><b>Nada fica guardado</b></string>
+    <string name="quiz_facto_sozinho">Se puderes, responde <b>sozinho/a</b></string>
+    <string name="quiz_nao_diagnostico">Não é um diagnóstico.</string>
+
+    <!-- Zona "Aprender" (entrada dos jogos) -->
+    <string name="desc_sinais">A Ana e a Sofia olham para pontos de interrogação: quais são os sinais?</string>
+    <string name="sinais_definicao">A violência doméstica é um <b>padrão de comportamentos abusivos</b> – psicológicos, físicos, sexuais ou económicos – praticados por <b>alguém próximo</b>: um parceiro ou parceira (atual ou ex), um familiar ou alguém com quem se vive. Pode acontecer a qualquer pessoa.</string>
+
+    <!-- Ilustrações dos jogos -->
+    <string name="desc_pensar">A Sofia pensa na resposta.</string>
+    <string name="desc_certo">A Sofia sorri: resposta certa.</string>
+    <string name="desc_errado">A Sofia fica surpreendida: não era bem assim.</string>
+
+    <!-- Ecrã "Tipos de violência" -->
+    <string name="tipos_titulo">Tipos de violência</string>
+    <string name="tipos_intro">Nem toda a violência deixa marcas. Toca num tipo para ver exemplos.</string>
+    <string name="ciclo_titulo">O ciclo da violência</string>
+    <string name="ciclo_texto">Muitas relações violentas seguem um ciclo que se repete:\n\n1. Tensão – o ambiente fica pesado e a vítima tenta evitar conflitos.\n2. Agressão – acontece um episódio de violência.\n3. Arrependimento – o agressor pede desculpa, promete mudar e pode ser carinhoso.\n\nDepois, a tensão volta a aumentar e tudo recomeça. Com o tempo, os episódios tendem a ser mais graves e mais frequentes. Este ciclo ajuda a perceber porque é tão difícil sair de uma relação violenta.</string>
+    <string name="tipos_apoio"><b>Tens dúvidas?</b> Linha gratuita, anónima e 24 horas.</string>
+    <string name="linha_numero">800 202 148</string>
+    <string name="tipos_fontes">Fontes: Ordem dos Psicólogos Portugueses, CIG, APAV e Women\'s Aid.</string>
+
+    <!-- Ecrã inicial da parte do quiz -->
+    <string name="definicoes">Definições</string>
+    <string name="definicoes_indisponiveis">Não foi possível abrir as definições.</string>
+    <string name="inicio_titulo">Olá. Estamos aqui para ajudar.</string>
+    <string name="inicio_quiz_texto">Perguntas sobre a tua relação</string>
+    <string name="inicio_aprender_titulo">Aprender</string>
+    <string name="inicio_aprender_texto">Sinais, tipos de violência e jogos</string>
+    <string name="dica_definicoes">Começa por aqui: configura a app</string>
+
+    <!-- Resultado: como usar o SOS -->
+
+    <!-- Design "Neutro" -->
+    <string name="inicio_topo">Bem-estar nas relações</string>
+    <string name="inicio_ajuda_titulo">Onde pedir ajuda</string>
+    <string name="inicio_ajuda_texto">112, linhas de apoio e plano de segurança</string>
+    <string name="perigo_ligar">Ligar 112</string>
+    <string name="o_que_assinalaste">O que assinalaste</string>
+    <string name="aprender_secao">Explorar</string>
+    <string name="tipos_desc">O que é cada tipo, com exemplos</string>
+    <string name="mitos_desc">Testa o que sabes sobre violência doméstica</string>
+    <string name="ajudar_desc">O que fazer quando alguém precisa de ajuda</string>
+    <string name="mensagem_rapida_titulo">Mensagem rápida</string>
+    <string name="mensagem_rapida_texto">Avisar as pessoas que escolheste</string>
+    <string name="aviso_sem_contactos_titulo">Ainda não escolheste ninguém</string>
+    <string name="aviso_sem_contactos_texto">Para usares a mensagem rápida, escolhe primeiro as pessoas que a vão receber.</string>
+    <string name="configurar_agora">Configurar agora</string>
+    <string name="agora_nao">Agora não</string>
+    <string name="falta_passo_titulo">Falta um passo</string>
+    <string name="falta_passo_texto">Para a mensagem rápida funcionar, a app precisa de autorização para enviar SMS e saber a tua localização.</string>
+    <string name="autorizar">Autorizar</string>
+    <string name="sem_autorizacao_titulo">Sem autorização</string>
+    <string name="sem_autorizacao_texto">Sem autorização para enviar SMS, a mensagem rápida não consegue avisar ninguém. Podes dá-la nas definições do Android.</string>
+    <string name="abrir_definicoes_android">Abrir definições do Android</string>
+    <string name="aviso_sem_localizacao">A mensagem vai sem a tua localização. Podes guardar uma morada de referência nas Definições.</string>
+
+    <!-- Ecrã "Como funciona" -->
+    <string name="como_funciona_titulo">Como funciona</string>
+    <string name="como_funciona_intro">Um guia rápido para tirares o máximo partido da app.</string>
+    <string name="passo1_titulo">Prepara a app</string>
+    <string name="passo1_texto">Na engrenagem, escolhe as tuas <b>pessoas de confiança</b>, a tua <b>mensagem</b> e uma <b>morada de referência</b>.</string>
+    <string name="passo2_titulo">Está tudo bem?</string>
+    <string name="passo2_texto">Perguntas sobre a tua relação. <b>Nada fica guardado.</b></string>
+    <string name="passo3_titulo">Aprender</string>
+    <string name="passo3_texto">Sinais, <b>tipos de violência</b> e <b>jogos</b>.</string>
+    <string name="passo4_titulo">Mensagem rápida</string>
+    <string name="passo4_texto">Avisa quem escolheste: <b>desliza o dedo para a direita</b> para enviar. Para lá chegares mais depressa, <b>mantém o dedo no ícone da app</b>.</string>
+    <string name="passo5_titulo">Onde pedir ajuda</string>
+    <string name="passo5_texto"><b>Em perigo imediato, liga 112.</b> Encontras também as <b>linhas de apoio</b> (gratuitas e confidenciais) e um <b>plano de segurança</b>.</string>
+    <string name="passo6_titulo">Sair rápido</string>
+    <string name="passo6_texto">Fecha a app <b>sem deixar rasto</b>.</string>
+    <string name="boas_vindas_titulo">Bem-vindo/a</string>
+    <string name="boas_vindas_texto">Queres ver como funciona a app? Demora menos de um minuto.</string>
+    <string name="ver_como_funciona">Ver como funciona</string>
+    <string name="sobre_titulo">Sobre a app</string>
+    <string name="sobre_texto">Projeto académico da unidade curricular de Programação de Dispositivos Móveis, Universidade da Beira Interior, 2026/2027.\n\nA informação baseia-se em materiais da Ordem dos Psicólogos Portugueses, APAV, CIG e Women\'s Aid. As ilustrações foram feitas para esta app.\n\nEsta app <b>não substitui apoio profissional nem serviços de emergência</b>. Em perigo imediato, <b>liga 112</b>.\n\nAs tuas respostas ao questionário <b>não são guardadas nem enviadas</b> para lado nenhum.</string>
+
+    <!-- Onde pedir ajuda -->
+    <string name="ajuda_titulo">Onde pedir ajuda</string>
+    <string name="ajuda_intro">Todas estas linhas são <b>gratuitas e confidenciais</b>.</string>
+    <string name="ajuda_112_titulo">Estou em perigo agora</string>
+    <string name="ajuda_112_texto">Ligar 112 · 24 horas</string>
+    <string name="ajuda_seccao">Apoio e informação</string>
+    <string name="ajuda_linha_titulo">800 202 148</string>
+    <string name="ajuda_linha_texto">Linha para vítimas de violência doméstica · 24h</string>
+    <string name="ajuda_sms_titulo">SMS 3060</string>
+    <string name="ajuda_sms_texto">Pedir ajuda sem falar · 24h</string>
+    <string name="ajuda_apav_titulo">116 006 · APAV</string>
+    <string name="ajuda_apav_texto">Apoio jurídico e psicológico · dias úteis, 8h–23h</string>
+    <string name="ajuda_144_titulo">144</string>
+    <string name="ajuda_144_texto">Sem sítio seguro para ficar · 24h</string>
+    <string name="ajuda_plano_titulo">Preparar um plano de segurança</string>
+    <string name="ajuda_plano_texto">Passos para te protegeres</string>
+
+    <!-- Plano de segurança -->
+    <string name="plano_titulo">Plano de segurança</string>
+    <string name="plano_intro">Ideias práticas para te protegeres. Escolhe as que fazem sentido para ti. <b>Nada do que vês aqui fica guardado.</b></string>
+    <string name="plano_fonte">Fonte: CIG – Comissão para a Cidadania e a Igualdade de Género, «Como aumentar a minha segurança: planos de segurança pessoal».</string>
+    <string name="estado_fechado">fechado</string>
+    <string name="estado_aberto">aberto</string>
+    <string name="resultado_plano">Preparar um plano de segurança</string>
+    <!-- Resultado do quiz -->
+    <string name="resultado_perigo">Algumas respostas indicam <b>perigo elevado</b>.</string>
+    <string name="resumo_um_sinal">Assinalaste 1 sinal de violência</string>
+    <string name="resumo_varios_sinais">Assinalaste %d sinais de violência</string>
+    <string name="resumo_sem_sinais">Não assinalaste nenhuma destas situações</string>
+    <string name="resumo_culpa"><b>A culpa não é tua.</b> Nada do que fazes justifica isto.</string>
+    <string name="resumo_sem_sinais_texto">Se alguma coisa mudar, ou se tiveres dúvidas, podes voltar a responder quando quiseres.</string>
+    <string name="resumo_sem_apoio"><b>Não estás sozinho/a.</b> Há quem te possa ouvir sem julgar.</string>
+    <string name="proximo_passo_titulo">Próximo passo</string>
+    <string name="proximo_passo_texto">Falar com alguém, só para tirar dúvidas. É <b>gratuito, anónimo</b> e funciona 24 horas.</string>
+    <string name="ligar_linha_curto">Ligar 800 202 148</string>
+    <string name="mais_ajuda">Mais ajuda</string>
+    <!-- Aprender -->
+    <string name="aprender_titulo">Aprender</string>
+    <string name="aprender_sub">Reconhecer os sinais e saber como ajudar.</string>
+    <string name="definicao_titulo">O que é a violência doméstica?</string>
+</resources>

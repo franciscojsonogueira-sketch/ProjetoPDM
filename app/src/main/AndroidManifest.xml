@@ -27,43 +27,40 @@
         </activity>
         <activity
             android:name=".configuracoes.SettingsActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
-
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
 
         </activity>
         <activity
             android:name=".configuracoes.ContactosActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".configuracoes.EditarContactoActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".configuracoes.MensagemActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".configuracoes.LocalReferenciaActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".configuracoes.AdicionarContactoActivity"
+            android:theme="@style/Theme.Quiz"
             android:exported="false"
             android:windowSoftInputMode="adjustResize" />
         <activity
             android:name=".sos.ui.SosActivity"
             android:exported="true"
             android:label="SOS">
-            <intent-filter>
-                <action android:name="android.intent.action.MAIN" />
-                <category android:name="android.intent.category.LAUNCHER" />
-            </intent-filter>
         </activity>
     </application>
 

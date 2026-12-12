@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Cores da app: estrutura limpa, com as cores das ilustrações (verde-água, lilás, mostarda). -->
+<resources>
+    <!-- Base -->
+    <color name="quiz_fundo">#FCFBF9</color>
+    <color name="quiz_superficie">#FFFFFF</color>
+    <color name="quiz_texto">#292E31</color>
+    <color name="quiz_texto_secundario">#626D73</color>
+    <color name="quiz_separador">#ECEAE6</color>
+    <color name="quiz_primaria">#2E9A85</color>
+    <color name="quiz_ok">#E3F3EE</color>
+    <color name="quiz_chip">#EFEEEB</color>
+    <color name="quiz_chip_texto">#3E4A50</color>
+    <color name="quiz_perigo">#FBE6E3</color>
+    <color name="quiz_perigo_texto">#B23A2E</color>
+
+    <!-- Cores de destaque (ícones, etiquetas) -->
+    <color name="quiz_verde">#2E9A85</color>
+    <color name="quiz_verde_fundo">#E3F3EE</color>
+    <color name="quiz_lilas">#6B5FA3</color>
+    <color name="quiz_lilas_fundo">#EEEAF8</color>
+    <color name="quiz_ambar">#C47F17</color>
+    <color name="quiz_ambar_fundo">#FFF1DC</color>
+    <color name="quiz_coral">#C0563F</color>
+    <color name="quiz_coral_fundo">#FCE8E3</color>
+    <color name="quiz_rosa">#A8466F</color>
+    <color name="quiz_rosa_fundo">#FBE7EF</color>
+</resources>
