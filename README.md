@@ -4,11 +4,11 @@ Aplicação Android de apoio a vítimas de violência doméstica, desenvolvida n
 
 **Grupo n.º 2**
 
-| Elemento | Número | Parte principal |
-|---|---|---|
-| Francisco Nogueira | 54157 | Definições (contactos, mensagem de ajuda, morada de referência) |
-| Diogo Nogueira | 53851 | SOS (envio de SMS com localização, reenvio) |
-| Beatriz Caldeirinha | 51914 | Quiz, jogos, ajuda, plano de segurança, design e integração |
+| Elemento | Número |
+|---|---|
+| Francisco Nogueira | 54157 |
+| Diogo Nogueira | 53851 |
+| Beatriz Caldeirinha | 51914 |
 
 Docente: Paulo Fazendeiro
 
