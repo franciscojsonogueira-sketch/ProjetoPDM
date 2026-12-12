@@ -20,7 +20,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
-// Funções comuns usadas por vários ecrãs: os da minha parte e também as Definições e o SOS dos colegas.
+// Funções comuns usadas por vários ecrãs: os do módulo quiz e também as Definições e o SOS (módulo app).
 
 /**
  * Evita que o conteúdo fique por baixo das barras do sistema (relógio, bateria, botões).
@@ -114,7 +114,7 @@ fun ligarPara(activity: AppCompatActivity, numero: String) {
     abrirOuAvisar(activity, intent, R.string.sem_app)
 }
 
-/** Abre as Definições (feitas pelos colegas, no módulo "app"). */
+/** Abre as Definições (no módulo "app"). */
 fun abrirDefinicoes(activity: AppCompatActivity) {
     // Usamos o nome do ecrã porque este módulo não depende do módulo "app"
     val definicoes = Intent()
@@ -125,9 +125,9 @@ fun abrirDefinicoes(activity: AppCompatActivity) {
 /**
  * Diz se já há contactos de confiança guardados nas Definições.
  *
- * Os colegas guardam os contactos na base de dados "projeto_pdm_db", tabela "contactos".
+ * As Definições guardam os contactos na base de dados "projeto_pdm_db", tabela "contactos".
  * Aqui só contamos quantos existem: não escrevemos nem alteramos nada.
- * Se os colegas mudarem o nome da base de dados ou da tabela, é preciso mudar aqui também
+ * Se o nome da base de dados ou da tabela mudar no módulo app, é preciso mudar aqui também
  * (até lá, a app comporta-se como se não houvesse contactos).
  */
 fun temContactosDeConfianca(activity: AppCompatActivity): Boolean {
@@ -150,7 +150,7 @@ fun temContactosDeConfianca(activity: AppCompatActivity): Boolean {
     }
 }
 
-// ===================== Mensagem rápida (SOS dos colegas) =====================
+// ===================== Mensagem rápida (SOS, módulo app) =====================
 
 /** Autorizações de que o SOS precisa: enviar SMS e saber a localização. */
 val PERMISSOES_SOS = arrayOf(
@@ -175,7 +175,7 @@ fun temPermissaoLocalizacao(activity: AppCompatActivity): Boolean {
 
 /**
  * Diz se há uma morada de referência guardada nas Definições.
- * Os colegas guardam-na em SharedPreferences "configuracoes_sos", chave "local_referencia".
+ * As Definições guardam-na em SharedPreferences "configuracoes_sos", chave "local_referencia".
  */
 fun temMoradaReferencia(activity: AppCompatActivity): Boolean {
     val preferencias = activity.getSharedPreferences("configuracoes_sos", Context.MODE_PRIVATE)
@@ -191,7 +191,7 @@ fun mensagemRapidaPronta(activity: AppCompatActivity): Boolean {
     return temContactosDeConfianca(activity) && temPermissaoSms(activity)
 }
 
-/** Abre o ecrã SOS feito pelos colegas. */
+/** Abre o ecrã SOS (no módulo "app"). */
 fun abrirSos(activity: AppCompatActivity) {
     // Usamos o nome do ecrã porque este módulo não depende do módulo "app"
     val sos = Intent()
