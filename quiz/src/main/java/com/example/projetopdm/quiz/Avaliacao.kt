@@ -14,8 +14,6 @@ data class Resultado(
     val sinais: List<Pergunta>,
     /** Quantos "Sim" houve nas perguntas sobre violência (sem contar as de risco). */
     val totalSinais: Int,
-    /** Quantos "Sim" houve nas perguntas de risco. */
-    val fatoresRisco: Int,
     /** true se houve "Sim" a estrangulamento, arma ou ameaça de morte. */
     val perigoCritico: Boolean,
     /** true se a pessoa disse que não tem ninguém a quem pedir ajuda. */
@@ -28,7 +26,6 @@ object Avaliacao {
     fun calcular(perguntas: List<Pergunta>, respostas: IntArray): Resultado {
         val sinais = ArrayList<Pergunta>()
         var totalSinais = 0
-        var fatoresRisco = 0
         var perigoCritico = false
         var semApoio = false
 
@@ -44,9 +41,8 @@ object Avaliacao {
             } else if (resposta == Resposta.SIM) {
                 sinais.add(pergunta)
 
-                if (pergunta.categoria == Categoria.RISCO) {
-                    fatoresRisco++
-                } else {
+                // As perguntas de risco não contam como sinais de violência
+                if (pergunta.categoria != Categoria.RISCO) {
                     totalSinais++
                 }
 
@@ -56,7 +52,7 @@ object Avaliacao {
             }
         }
 
-        return Resultado(sinais, totalSinais, fatoresRisco, perigoCritico, semApoio)
+        return Resultado(sinais, totalSinais, perigoCritico, semApoio)
     }
 
     /**

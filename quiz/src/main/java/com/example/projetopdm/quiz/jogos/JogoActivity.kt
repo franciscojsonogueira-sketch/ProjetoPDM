@@ -181,7 +181,7 @@ class JogoActivity : AppCompatActivity() {
         }
         tvFeedback.text = texto
         tvFeedback.visibility = View.VISIBLE
-        // Caixa verde se acertou, cinzenta se não
+        // Caixa verde se acertou, cinzenta-clara se não
         if (opcao.correta) {
             tvFeedback.setBackgroundResource(R.drawable.bg_ok)
         } else {

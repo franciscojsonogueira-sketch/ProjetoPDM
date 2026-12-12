@@ -35,7 +35,7 @@ class AvaliacaoTest {
         val r = Avaliacao.calcular(perguntas, intArrayOf(Resposta.NAO, Resposta.SIM))
         assertTrue(r.perigoCritico)
         assertEquals(0, r.totalSinais)
-        assertEquals(1, r.fatoresRisco)
+        assertEquals(1, r.sinais.size) // a frase de risco aparece nos cartões do resultado
     }
 
     @Test
@@ -50,7 +50,6 @@ class AvaliacaoTest {
         )
         assertEquals(2, r.totalSinais)
         assertEquals(listOf("PSI1", "ECO1"), r.sinais.map { it.id })
-        assertEquals(0, r.fatoresRisco) // a rede de apoio não soma risco
         assertTrue(r.semApoio)
         assertFalse(r.perigoCritico)
     }

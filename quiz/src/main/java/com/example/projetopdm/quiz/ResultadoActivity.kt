@@ -6,7 +6,6 @@ import android.os.Bundle
 import android.text.Html
 import android.text.TextUtils
 import android.view.View
-import android.view.WindowManager
 import android.widget.Button
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -35,8 +34,8 @@ class ResultadoActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // Privacidade: este ecrã não aparece na lista de apps recentes nem em capturas de ecrã
-        window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        // Conteúdo sensível: sem capturas de ecrã nem pré-visualização nas apps recentes
+        bloquearCapturas(this)
         enableEdgeToEdge()
         setContentView(R.layout.activity_resultado)
         aplicarInsets(findViewById(R.id.main))
@@ -53,7 +52,7 @@ class ResultadoActivity : AppCompatActivity() {
         }
         val resultado = Avaliacao.calcular(perguntas, respostas)
 
-        // 1. Perigo elevado
+        // A caixa de perigo só aparece com perigo elevado
         val layoutPerigo = findViewById<View>(R.id.layoutPerigo)
         if (resultado.perigoCritico) {
             layoutPerigo.visibility = View.VISIBLE
@@ -61,10 +60,9 @@ class ResultadoActivity : AppCompatActivity() {
             layoutPerigo.visibility = View.GONE
         }
 
-        // 2. Resumo
         mostrarResumo(resultado)
 
-        // 3. Próximo passo (o plano só aparece se houver pelo menos um sinal)
+        // O plano de segurança só aparece se houver pelo menos um sinal
         val btnPlano = findViewById<Button>(R.id.btnPlanoSeguranca)
         if (resultado.sinais.isNotEmpty()) {
             btnPlano.visibility = View.VISIBLE
@@ -72,10 +70,8 @@ class ResultadoActivity : AppCompatActivity() {
             btnPlano.visibility = View.GONE
         }
 
-        // 4. Cartões com o que a pessoa assinalou
         mostrarSinais(resultado)
 
-        // Botões
         findViewById<Button>(R.id.btnPerigo112).setOnClickListener {
             ligarPara(this, "112")
         }

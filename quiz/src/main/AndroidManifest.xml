@@ -22,7 +22,7 @@
                 android:resource="@xml/atalhos_quiz" />
         </activity>
 
-        <!-- "Como funciona" (abre pelo "?" do ecrã inicial) -->
+        <!-- "Como funciona" (abre pelo "i" do ecrã inicial) -->
         <activity
             android:name=".ComoFuncionaActivity"
             android:exported="false"
@@ -37,6 +37,13 @@
             android:theme="@style/Theme.Quiz" />
         <activity
             android:name=".PlanoSegurancaActivity"
+            android:exported="false"
+            android:screenOrientation="portrait"
+            android:theme="@style/Theme.Quiz" />
+
+        <!-- "Ajuda discreta": pré-visualização do SOS (abre nas Definições) -->
+        <activity
+            android:name=".AjudaDiscretaActivity"
             android:exported="false"
             android:screenOrientation="portrait"
             android:theme="@style/Theme.Quiz" />

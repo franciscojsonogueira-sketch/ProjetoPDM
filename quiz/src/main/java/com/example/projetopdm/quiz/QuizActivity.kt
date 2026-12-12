@@ -4,7 +4,6 @@ import android.content.Intent
 import android.content.res.ColorStateList
 import android.os.Bundle
 import android.view.View
-import android.view.WindowManager
 import android.widget.Button
 import android.widget.RadioGroup
 import android.widget.TextView
@@ -35,14 +34,11 @@ class QuizActivity : AppCompatActivity() {
         const val EXTRA_RESPOSTAS = "respostas"
     }
 
-    // Todas as perguntas: primeiro as 12 principais, depois as 10 de risco
     private val perguntas = BancoPerguntas.doGrupo(Grupo.NUCLEO) + BancoPerguntas.doGrupo(Grupo.RISCO)
     private val numPrincipais = BancoPerguntas.doGrupo(Grupo.NUCLEO).size
 
-    // A resposta a cada pergunta (no início, nenhuma está respondida)
     private val respostas = IntArray(perguntas.size) { Resposta.SEM_RESPOSTA }
 
-    // Posição da pergunta que está no ecrã
     private var indice = 0
 
     // true enquanto o código marca a resposta antiga (ao voltar atrás), para não avançar sozinho
@@ -63,8 +59,8 @@ class QuizActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // Privacidade: este ecrã não aparece na lista de apps recentes nem em capturas de ecrã
-        window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        // Conteúdo sensível: sem capturas de ecrã nem pré-visualização nas apps recentes
+        bloquearCapturas(this)
         enableEdgeToEdge()
         setContentView(R.layout.activity_quiz)
         aplicarInsets(findViewById(R.id.main))

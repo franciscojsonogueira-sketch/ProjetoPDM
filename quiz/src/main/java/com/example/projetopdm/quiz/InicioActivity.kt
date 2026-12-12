@@ -11,7 +11,7 @@ import com.example.projetopdm.quiz.jogos.AprenderActivity
 
 /**
  * Ecrã inicial da app (é o único ícone): engrenagem no topo (abre as Definições) e uma lista
- * com "Está tudo bem?", "Aprender", "Mensagem rápida" (SOS) e "Ligar 112".
+ * com "Está tudo bem?", "Aprender", "Mensagem rápida" (SOS) e "Onde pedir ajuda".
  */
 class InicioActivity : AppCompatActivity() {
 
@@ -77,7 +77,7 @@ class InicioActivity : AppCompatActivity() {
 
     /**
      * Na primeira vez que a app abre, pergunta se a pessoa quer ver como funciona.
-     * Seja qual for a resposta, não volta a aparecer (o "?" fica sempre disponível).
+     * Seja qual for a resposta, não volta a aparecer (o "i" fica sempre disponível).
      */
     private fun mostrarBoasVindasNaPrimeiraVez() {
         val preferencias = getSharedPreferences(PREFERENCIAS, MODE_PRIVATE)

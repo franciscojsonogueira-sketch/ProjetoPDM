@@ -1,6 +1,7 @@
 package com.example.projetopdm.quiz
 
 import android.Manifest
+import android.app.ActivityManager
 import android.content.ActivityNotFoundException
 import android.content.Context
 import android.content.Intent
@@ -9,6 +10,7 @@ import android.content.pm.PackageManager
 import android.net.Uri
 import android.provider.Settings
 import android.view.View
+import android.view.WindowManager
 import android.widget.ImageView
 import android.widget.Toast
 import androidx.activity.result.ActivityResultLauncher
@@ -18,7 +20,7 @@ import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 
-// Funções de ajuda usadas por vários ecrãs do quiz e dos jogos.
+// Funções comuns usadas por vários ecrãs: os da minha parte e também as Definições e o SOS dos colegas.
 
 /**
  * Evita que o conteúdo fique por baixo das barras do sistema (relógio, bateria, botões).
@@ -42,6 +44,14 @@ fun aplicarInsets(view: View) {
     }
 }
 
+/**
+ * Ecrãs com conteúdo sensível: bloqueia capturas de ecrã e esconde o conteúdo
+ * na lista de apps recentes.
+ */
+fun bloquearCapturas(activity: AppCompatActivity) {
+    activity.window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+}
+
 /** Seta "Voltar" do topo: fecha o ecrã atual e volta ao anterior. */
 fun ativarBotaoVoltar(activity: AppCompatActivity) {
     val botao = activity.findViewById<View>(R.id.btnVoltar)
@@ -57,7 +67,32 @@ fun ativarBotaoVoltar(activity: AppCompatActivity) {
 fun ativarSairRapido(activity: AppCompatActivity) {
     val botao = activity.findViewById<View>(R.id.btnSairRapido)
     botao.setOnClickListener {
-        activity.finishAndRemoveTask()
+        sairDaApp(activity)
+    }
+
+    // Enquanto o teclado está aberto, o botão esconde-se: senão sobe com o teclado
+    // e tapa o resto do ecrã (por exemplo, o botão "Guardar" dos formulários).
+    val raiz = activity.window.decorView
+    raiz.viewTreeObserver.addOnGlobalLayoutListener {
+        val insets = ViewCompat.getRootWindowInsets(raiz)
+        val tecladoAberto = insets != null && insets.isVisible(WindowInsetsCompat.Type.ime())
+        if (tecladoAberto) {
+            botao.visibility = View.GONE
+        } else {
+            botao.visibility = View.VISIBLE
+        }
+    }
+}
+
+/**
+ * Fecha a app toda e tira-a das apps recentes.
+ * Não basta activity.finishAndRemoveTask(): num ecrã que não é o primeiro,
+ * isso só fecha esse ecrã e a app volta ao anterior.
+ */
+fun sairDaApp(activity: AppCompatActivity) {
+    val gestor = activity.getSystemService(ActivityManager::class.java)
+    for (tarefa in gestor.appTasks) {
+        tarefa.finishAndRemoveTask() // fecha todos os ecrãs desta tarefa e tira-a dos recentes
     }
 }
 

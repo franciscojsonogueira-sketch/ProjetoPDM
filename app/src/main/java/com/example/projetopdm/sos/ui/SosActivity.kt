@@ -17,6 +17,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.example.projetopdm.R
+import com.example.projetopdm.quiz.sairDaApp
 import com.example.projetopdm.sos.domain.SosState
 import kotlinx.coroutines.launch
 
@@ -86,7 +87,7 @@ class SosActivity : AppCompatActivity() {
                     if (state == SosState.Sent) {
                         tvEstado.postDelayed({
                             if (viewModel.state.value == SosState.Sent) {
-                                finishAndRemoveTask()
+                                sairDaApp(this@SosActivity)
                             }
                         }, 2000)
                     }

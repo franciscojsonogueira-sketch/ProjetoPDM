@@ -12,7 +12,7 @@
     android:paddingBottom="16dp"
     tools:context=".InicioActivity">
 
-    <!-- Topo: "?" à esquerda (como funciona) e engrenagem à direita (Definições) -->
+    <!-- Topo: "i" à esquerda (como funciona) e engrenagem à direita (Definições) -->
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"

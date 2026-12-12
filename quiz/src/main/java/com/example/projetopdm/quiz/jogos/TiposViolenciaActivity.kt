@@ -16,7 +16,7 @@ import com.example.projetopdm.quiz.ligarPara
 
 /**
  * "Tipos de violência": um cartão por tipo, com miniatura e frase curta; os exemplos abrem ao tocar.
- * Abre a partir do ecrã "Quais são os sinais?" e do resultado do quiz.
+ * Abre a partir do ecrã "Aprender" e do resultado do quiz.
  */
 class TiposViolenciaActivity : AppCompatActivity() {
 

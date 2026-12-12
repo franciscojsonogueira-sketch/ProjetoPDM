@@ -2,8 +2,6 @@ package com.example.projetopdm.quiz
 
 import android.os.Bundle
 import android.text.Html
-import android.view.View
-import android.view.WindowManager
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
@@ -18,8 +16,8 @@ class PlanoSegurancaActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
-        // Conteúdo sensível: bloquear capturas de ecrã e esconder o ecrã nas apps recentes
-        window.setFlags(WindowManager.LayoutParams.FLAG_SECURE, WindowManager.LayoutParams.FLAG_SECURE)
+        // Conteúdo sensível: sem capturas de ecrã nem pré-visualização nas apps recentes
+        bloquearCapturas(this)
         enableEdgeToEdge()
         setContentView(R.layout.activity_plano_seguranca)
         aplicarInsets(findViewById(R.id.main))

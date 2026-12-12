@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- "Como funciona": explica a app em passos curtos. Abre pelo "?" do ecrã inicial. -->
+<!-- "Como funciona": explica a app em passos curtos. Abre pelo "i" do ecrã inicial. -->
 <LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/main"

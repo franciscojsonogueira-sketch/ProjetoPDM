@@ -165,4 +165,14 @@
     <string name="aprender_titulo">Aprender</string>
     <string name="aprender_sub">Reconhecer os sinais e saber como ajudar.</string>
     <string name="definicao_titulo">O que é a violência doméstica?</string>
+    <!-- Ajuda discreta (pré-visualização do SOS) -->
+    <string name="discreta_titulo">Ajuda discreta</string>
+    <string name="discreta_intro">Assim funciona a mensagem rápida. Este ecrã é só um exemplo.</string>
+    <string name="discreta_desc_exemplo">Exemplo do ecrã da mensagem rápida: fundo escuro, com o texto «Desliza para a direita» e uma seta.</string>
+    <string name="discreta_exemplo_texto">Desliza para a direita</string>
+    <string name="discreta_passo1"><b>Desliza o dedo para a direita</b> no ecrã escuro para enviar.</string>
+    <string name="discreta_passo2">A tua mensagem vai para as <b>pessoas de confiança</b>, com a localização.</string>
+    <string name="discreta_passo3">Depois de enviada, <b>a app fecha-se sozinha</b>.</string>
+    <string name="discreta_dica"><b>Dica:</b> depois de enviar, vira o telemóvel com o <b>ecrã para baixo</b>, para ninguém ver o que fizeste.</string>
+    <string name="discreta_nota">Isto é só uma pré-visualização. Nada é enviado.</string>
 </resources>
