@@ -2,7 +2,7 @@
 
 Aplicação Android de apoio a vítimas de violência doméstica, desenvolvida no mini-projeto coletivo de **Programação de Dispositivos Móveis** (Universidade da Beira Interior, 2026/2027).
 
-**Grupo n.º [X]**
+**Grupo n.º 2**
 
 | Elemento | Número | Parte principal |
 |---|---|---|
