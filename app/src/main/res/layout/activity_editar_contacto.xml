@@ -1,55 +1,91 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Editar contacto de confiança. -->
+<!-- O FrameLayout trata das barras do sistema; o LinearLayout de dentro tem as margens. -->
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="24dp"
-    android:background="@color/fundo">
+    android:background="@color/quiz_fundo"
+    android:fitsSystemWindows="true">
 
-    <TextView
+    <LinearLayout
         android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/editar_contacto"
-        android:textSize="24sp"
-        android:textStyle="bold"
-        android:textColor="@color/texto_principal"
-        android:layout_marginBottom="24dp" />
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:paddingStart="16dp"
+        android:paddingEnd="16dp"
+        android:paddingBottom="16dp">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/nome_contacto"
-        android:layout_marginBottom="8dp" />
+        <include layout="@layout/barra_voltar" />
 
-    <EditText
-        android:id="@+id/editNome"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="@string/nome_contacto_hint"
-        android:inputType="textPersonName"
-        android:singleLine="true"
-        android:layout_marginBottom="20dp" />
+        <ScrollView
+            android:layout_width="match_parent"
+            android:layout_height="0dp"
+            android:layout_weight="1">
 
-    <TextView
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/telefone_contacto"
-        android:layout_marginBottom="8dp" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:paddingBottom="8dp">
+                <TextView
+                    android:accessibilityHeading="true"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:text="@string/editar_contacto"
+                    android:textSize="28sp"
+                    android:textStyle="bold" />
 
-    <EditText
-        android:id="@+id/editTelefone"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:hint="@string/telefone_contacto_hint"
-        android:inputType="number"
-        android:maxLength="9"
-        android:singleLine="true"
-        android:layout_marginBottom="28dp" />
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="28dp"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/nome_contacto"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
 
-    <Button
-        android:id="@+id/btnGuardarContacto"
-        android:layout_width="match_parent"
-        android:layout_height="wrap_content"
-        android:text="@string/guardar_alteracoes" />
+                <EditText
+                    android:id="@+id/editNome"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_cartao"
+                    android:hint="@string/nome_contacto_hint"
+                    android:inputType="textPersonName"
+                    android:maxLength="40"
+                    android:padding="16dp"
+                    android:textSize="17sp" />
 
-</LinearLayout>
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="20dp"
+                    android:layout_marginBottom="6dp"
+                    android:text="@string/telefone_contacto"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <EditText
+                    android:id="@+id/editTelefone"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_cartao"
+                    android:hint="@string/telefone_contacto_hint"
+                    android:inputType="number"
+                    android:padding="16dp"
+                    android:textSize="17sp"
+                    android:maxLength="9" />
+
+                <Button
+                    android:id="@+id/btnGuardarContacto"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="24dp"
+                    android:text="@string/guardar_alteracoes" />
+            </LinearLayout>
+        </ScrollView>
+
+        <include layout="@layout/barra_sair" />
+    </LinearLayout>
+
+</FrameLayout>

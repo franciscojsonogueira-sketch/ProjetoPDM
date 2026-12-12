@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Seta desenhada à mão, com um laço, a apontar para a engrenagem. Desenho original do projeto. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="56dp"
+    android:tint="?attr/colorControlNormal"
+    android:viewportWidth="64"
+    android:viewportHeight="56">
+    <path
+        android:pathData="M6,46 C18,50 30,48 34,38 C38,28 26,24 24,32 C22,40 36,42 44,34 C52,26 56,16 57,6"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:pathData="M50,12 L57,5 L62,13"
+        android:strokeColor="@android:color/white"
+        android:strokeWidth="2.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+</vector>

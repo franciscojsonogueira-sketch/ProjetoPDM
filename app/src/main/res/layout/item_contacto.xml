@@ -1,13 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
+<!-- Um contacto da lista: cartão com nome, telefone e botões de editar e eliminar. -->
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginBottom="8dp"
-    android:orientation="horizontal"
+    android:layout_marginBottom="10dp"
+    android:background="@drawable/bg_cartao"
     android:gravity="center_vertical"
-    android:background="@color/superficie"
-    android:padding="16dp">
+    android:orientation="horizontal"
+    android:paddingStart="16dp"
+    android:paddingTop="12dp"
+    android:paddingEnd="8dp"
+    android:paddingBottom="12dp">
 
     <LinearLayout
         android:layout_width="0dp"
@@ -19,34 +22,35 @@
             android:id="@+id/txtNomeContacto"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:textSize="16sp"
-            android:textStyle="bold"
-            android:textColor="@color/texto_principal"/>
+            android:textColor="@color/quiz_texto"
+            android:textSize="18sp"
+            android:textStyle="bold" />
 
         <TextView
             android:id="@+id/txtTelefoneContacto"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="4dp"
-            android:textSize="13sp"
-            android:textColor="@color/texto_secundario"/>
-
+            android:layout_marginTop="2dp"
+            android:textColor="@color/quiz_texto_secundario"
+            android:textSize="15sp" />
     </LinearLayout>
 
     <ImageButton
         android:id="@+id/btnEditarContacto"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:src="@drawable/ic_edit"
         android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="@string/editar_contacto"/>
+        android:contentDescription="@string/editar_contacto"
+        android:src="@drawable/ic_edit"
+        android:tint="@color/quiz_texto_secundario" />
 
     <ImageButton
         android:id="@+id/btnEliminarContacto"
         android:layout_width="48dp"
         android:layout_height="48dp"
-        android:src="@drawable/ic_delete"
         android:background="?attr/selectableItemBackgroundBorderless"
-        android:contentDescription="@string/eliminar_contacto"/>
+        android:contentDescription="@string/eliminar_contacto"
+        android:src="@drawable/ic_delete"
+        android:tint="@color/quiz_perigo_texto" />
 
 </LinearLayout>

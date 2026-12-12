@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- "Sair rápido": em baixo, onde o polegar chega com o telemóvel numa só mão.
+     Cinzento-escuro com texto branco: é o botão que mais se vê no ecrã, mas sem parecer um alarme. -->
+<Button xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/btnSairRapido"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:minHeight="56dp"
+    android:layout_marginTop="8dp"
+    android:text="@string/sair_rapido"
+    android:textColor="@color/quiz_superficie"
+    android:textSize="17sp"
+    android:textStyle="bold"
+    app:backgroundTint="@color/quiz_texto"
+    app:icon="@drawable/ic_sair"
+    app:iconGravity="textStart"
+    app:iconPadding="10dp"
+    app:iconTint="@color/quiz_superficie" />

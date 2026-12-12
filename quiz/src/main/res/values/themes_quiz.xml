@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tema dos ecrãs do quiz e dos jogos: claro, com as cores do design "Neutro". -->
+<resources>
+    <style name="Theme.Quiz" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/quiz_primaria</item>
+        <item name="colorOnPrimary">@color/quiz_superficie</item>
+        <item name="colorPrimaryContainer">@color/quiz_ok</item>
+        <item name="colorOnPrimaryContainer">@color/quiz_texto</item>
+        <item name="colorSurface">@color/quiz_superficie</item>
+        <item name="colorOnSurface">@color/quiz_texto</item>
+        <item name="colorOnSurfaceVariant">@color/quiz_texto_secundario</item>
+        <item name="colorOutline">@color/quiz_separador</item>
+        <item name="android:colorBackground">@color/quiz_fundo</item>
+        <item name="android:windowBackground">@color/quiz_fundo</item>
+        <item name="android:textColorPrimary">@color/quiz_texto</item>
+        <item name="android:textColorSecondary">@color/quiz_texto_secundario</item>
+    </style>
+
+    <!-- Cantos das ilustrações (usados com ShapeableImageView) -->
+    <style name="Quiz.Forma.Arredondada" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">20dp</item>
+    </style>
+    <style name="Quiz.Forma.Miniatura" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+    <style name="Quiz.Forma.Circulo" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>

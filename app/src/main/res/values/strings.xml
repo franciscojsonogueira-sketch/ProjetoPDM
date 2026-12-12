@@ -1,7 +1,7 @@
 <resources>
     <string name="app_name">ProjetoPDM</string>
-    <string name="configuracoes_titulo">CONFIGURAÇÕES</string>
-    <string name="configuracoes_subtitulo">Prepare e personalize as suas preferências de ajuda.</string>
+    <string name="configuracoes_titulo">Definições</string>
+    <string name="configuracoes_subtitulo">Prepara e personaliza as tuas preferências de ajuda.</string>
     <string name="configuracoes_ajuda_titulo">INFORMAÇÕES DE AJUDA</string>
     <string name="contactos_confianca">Contactos de confiança</string>
     <string name="mensagem_ajuda">Mensagem de ajuda</string>
@@ -19,7 +19,7 @@
     <string name="nome_contacto">Nome</string>
     <string name="nome_contacto_hint">Introduz o nome</string>
     <string name="telefone_contacto">Telefone</string>
-    <string name="telefone_contacto_hint">Introduz o número de telefone</string>
+    <string name="telefone_contacto_hint">Número de telemóvel (ex.: 912345678)</string>
     <string name="guardar_contacto">Guardar contacto</string>
     <string name="guardar_alteracoes">Guardar alterações</string>
     <string name="mensagem_ajuda_descricao">Personaliza a mensagem que será utilizada no pedido de ajuda.</string>
@@ -32,9 +32,9 @@
     <string name="localizacao_descricao">Configura como a localização poderá ser incluída no pedido de ajuda.</string>
 
     <string name="localizacao_atual">Localização atual</string>
-    <string name="localizacao_atual_descricao">Ao ativar o SOS, a aplicação tentará obter automaticamente a localização atual do dispositivo, caso tenha permissão.</string>
+    <string name="localizacao_atual_descricao">Ao ativar o SOS, a app tenta obter a localização atual do telemóvel, se tiver autorização.</string>
 
-    <string name="local_referencia_descricao">Define uma morada alternativa para utilizar quando não for possível obter a localização atual.</string>
+    <string name="local_referencia_descricao">Define uma morada alternativa para utilizar quando não for possível obter a localização atual. Para a apagar, deixa o campo vazio e guarda.</string>
     <string name="local_referencia_hint">Rua, número, código postal e localidade</string>
     <string name="guardar_local">Guardar morada</string>
 

@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Fundo escuro igual ao ecrã do SOS, para a pré-visualização da "Ajuda discreta". -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <solid android:color="#0B0C0D" />
+    <corners android:radius="20dp" />
+</shape>

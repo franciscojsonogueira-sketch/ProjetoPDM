@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Pequeno círculo com a cor do tipo de violência (a cor muda-se no código). -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@color/quiz_texto_secundario" />
+</shape>

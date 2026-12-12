@@ -4,6 +4,7 @@ import android.Manifest
 import android.annotation.SuppressLint
 import android.os.Bundle
 import android.view.MotionEvent
+import android.view.View
 import android.widget.FrameLayout
 import android.widget.TextView
 import androidx.activity.result.contract.ActivityResultContracts
@@ -16,6 +17,7 @@ import androidx.lifecycle.Lifecycle
 import androidx.lifecycle.lifecycleScope
 import androidx.lifecycle.repeatOnLifecycle
 import com.example.projetopdm.R
+import com.example.projetopdm.quiz.sairDaApp
 import com.example.projetopdm.sos.domain.SosState
 import kotlinx.coroutines.launch
 
@@ -65,17 +67,29 @@ class SosActivity : AppCompatActivity() {
             true
         }
 
-        // Só para testes
+        // Texto do estado do envio, em frases que a vítima percebe
+        tvEstado.textAlignment = View.TEXT_ALIGNMENT_CENTER
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 viewModel.state.collect { state ->
                     tvEstado.text = when (state) {
-                        SosState.Idle -> "Deslize para a direita"
-                        SosState.Sending -> "A enviar..."
-                        SosState.Pending -> "Pendente"
-                        SosState.Sent -> "Pedido enviado"
-                        SosState.PartialFailure -> "Parcial"
-                        SosState.Failed -> "Falhou"
+                        SosState.Idle -> "Desliza para a direita"
+                        SosState.Sending -> "A enviar…"
+                        SosState.Pending -> "Sem rede. A tentar outra vez…\nNão feches a app."
+                        SosState.Sent -> "Mensagem enviada."
+                        SosState.PartialFailure -> "Só alguns contactos receberam.\nA tentar outra vez…"
+                        SosState.Failed -> "Não foi possível enviar.\nSe estiveres em perigo, liga 112."
+                    }
+
+                    // Depois de enviada, mostra a confirmação 2 segundos e fecha a app
+                    // (como o "Sair rápido": sai também das apps recentes).
+                    // Só neste caso: se estiver pendente, fechar cancelava as novas tentativas.
+                    if (state == SosState.Sent) {
+                        tvEstado.postDelayed({
+                            if (viewModel.state.value == SosState.Sent) {
+                                sairDaApp(this@SosActivity)
+                            }
+                        }, 2000)
                     }
                 }
             }

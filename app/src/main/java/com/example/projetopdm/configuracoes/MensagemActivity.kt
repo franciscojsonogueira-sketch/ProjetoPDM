@@ -6,12 +6,18 @@ import android.widget.EditText
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
 import com.example.projetopdm.R
+import com.example.projetopdm.quiz.ativarBotaoVoltar
+import com.example.projetopdm.quiz.ativarSairRapido
 
 class MensagemActivity : AppCompatActivity() {
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_mensagem)
+
+        // Seta "Voltar" e botão "Sair rápido" (funções do módulo quiz)
+        ativarBotaoVoltar(this)
+        ativarSairRapido(this)
 
         //---------------------------------------------------------------------------------
 

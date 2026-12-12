@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Atalho que aparece ao manter o dedo no ícone da app: abre a "Mensagem rápida" (SOS). -->
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_aviao"
+        android:shortcutId="mensagem_rapida"
+        android:shortcutShortLabel="@string/mensagem_rapida_titulo">
+        <intent
+            android:action="com.example.projetopdm.MENSAGEM_RAPIDA"
+            android:targetClass="com.example.projetopdm.quiz.InicioActivity"
+            android:targetPackage="com.example.projetopdm" />
+    </shortcut>
+</shortcuts>
