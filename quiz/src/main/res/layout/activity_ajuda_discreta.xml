@@ -227,6 +227,17 @@
                     android:textSize="16sp" />
             </LinearLayout>
 
+            <!-- O SMS fica no histórico de Mensagens: frase combinada ou apagar depois -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:background="@drawable/bg_cartao"
+                android:lineSpacingExtra="3dp"
+                android:padding="16dp"
+                android:text="@string/discreta_historico"
+                android:textSize="16sp" />
+
             <TextView
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"

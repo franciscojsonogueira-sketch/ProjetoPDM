@@ -27,6 +27,7 @@
     <string name="guardar_mensagem">Guardar mensagem</string>
     <string name="mensagem_padrao">Preciso de ajuda, chama alguém.</string>
     <string name="mensagem_guardada">Mensagem guardada com sucesso</string>
+    <string name="mensagem_dica_codigo"><b>Dica:</b> o SMS fica no histórico da app de Mensagens. Usa uma frase combinada com as tuas pessoas de confiança (ex.: «Esqueci-me das chaves, passa cá»), para quem vir o telemóvel não perceber que é um pedido de ajuda.</string>
     <string name="mensagem_vazia">Introduz uma mensagem de ajuda</string>
     <string name="localizacao_titulo">Localização de ajuda</string>
     <string name="localizacao_descricao">Configura como a localização poderá ser incluída no pedido de ajuda.</string>

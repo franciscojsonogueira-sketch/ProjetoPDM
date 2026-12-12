@@ -174,5 +174,6 @@
     <string name="discreta_passo2">A tua mensagem vai para as <b>pessoas de confiança</b>, com a localização.</string>
     <string name="discreta_passo3">Depois de enviada, <b>a app fecha-se sozinha</b>.</string>
     <string name="discreta_dica"><b>Dica:</b> depois de enviar, vira o telemóvel com o <b>ecrã para baixo</b>, para ninguém ver o que fizeste.</string>
+    <string name="discreta_historico"><b>Atenção:</b> a mensagem enviada fica no <b>histórico da app de Mensagens</b>. Usa uma frase combinada com as tuas pessoas de confiança, ou apaga-a depois de enviar.</string>
     <string name="discreta_nota">Isto é só uma pré-visualização. Nada é enviado.</string>
 </resources>
