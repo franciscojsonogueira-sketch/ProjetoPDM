@@ -19,6 +19,8 @@ import androidx.lifecycle.repeatOnLifecycle
 import com.example.projetopdm.R
 import com.example.projetopdm.quiz.sairDaApp
 import com.example.projetopdm.sos.domain.SosState
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 
 class SosActivity : AppCompatActivity() {
@@ -69,27 +71,53 @@ class SosActivity : AppCompatActivity() {
 
         // Texto do estado do envio, em frases que a vítima percebe
         tvEstado.textAlignment = View.TEXT_ALIGNMENT_CENTER
+
+        var hideJob: Job? = null
+        var exitJob: Job? = null
+
         lifecycleScope.launch {
             repeatOnLifecycle(Lifecycle.State.STARTED) {
                 viewModel.state.collect { state ->
-                    tvEstado.text = when (state) {
-                        SosState.Idle -> "Desliza para a direita"
-                        SosState.Sending -> "A enviar…"
-                        SosState.Pending -> "Sem rede. A tentar outra vez…\nNão feches a app."
-                        SosState.Sent -> "Mensagem enviada."
-                        SosState.PartialFailure -> "Só alguns contactos receberam.\nA tentar outra vez…"
-                        SosState.Failed -> "Não foi possível enviar.\nSe estiveres em perigo, liga 112."
-                    }
+                    hideJob?.cancel()
+                    exitJob?.cancel()
 
-                    // Depois de enviada, mostra a confirmação 2 segundos e fecha a app
-                    // (como o "Sair rápido": sai também das apps recentes).
-                    // Só neste caso: se estiver pendente, fechar cancelava as novas tentativas.
-                    if (state == SosState.Sent) {
-                        tvEstado.postDelayed({
-                            if (viewModel.state.value == SosState.Sent) {
-                                sairDaApp(this@SosActivity)
+                    when (state) {
+                        SosState.Idle -> {
+                            tvEstado.visibility = View.VISIBLE
+                            tvEstado.text = "Desliza para a direita"
+                        }
+                        SosState.Sending -> {
+                            // Se já estava oculto (a re-tentar silenciosamente), continua oculto para não piscar
+                            if (tvEstado.visibility == View.VISIBLE) {
+                                tvEstado.text = "A enviar…"
                             }
-                        }, 2000)
+                        }
+                        SosState.Pending, SosState.PartialFailure -> {
+                            tvEstado.visibility = View.VISIBLE
+                            tvEstado.text = when (state) {
+                                SosState.Pending -> "Sem rede. A tentar outra vez…\nNão feches a app."
+                                else -> "Só alguns contactos receberam.\nA tentar outra vez…"
+                            }
+                            // Passados 2 segundos, oculta o texto (ecrã fica todo preto, app continua a tentar)
+                            hideJob = lifecycleScope.launch {
+                                delay(2000)
+                                tvEstado.visibility = View.INVISIBLE
+                            }
+                        }
+                        SosState.Sent -> {
+                            tvEstado.visibility = View.VISIBLE
+                            tvEstado.text = "Mensagem enviada."
+                            exitJob = lifecycleScope.launch {
+                                delay(2000)
+                                if (viewModel.state.value == SosState.Sent) {
+                                    sairDaApp(this@SosActivity)
+                                }
+                            }
+                        }
+                        SosState.Failed -> {
+                            tvEstado.visibility = View.VISIBLE
+                            tvEstado.text = "Não foi possível enviar.\nSe estiveres em perigo, liga 112."
+                        }
                     }
                 }
             }
